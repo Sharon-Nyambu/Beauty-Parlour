@@ -1,0 +1,5 @@
+- [x] Fix layout in resources/views/invoices/show.blade.php
+- [x] Fix layout in resources/views/invoices/index.blade.php
+- [x] Test the invoices.show page
+- [x] Display payment information on appointments resource
+- [x] Fix staff display showing N/A instead of name and email
